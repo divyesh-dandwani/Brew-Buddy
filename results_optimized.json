@@ -1,0 +1,154 @@
+[
+  {
+    "question": "How long can I keep an opened bottle of cold brew in the fridge?",
+    "answer": "Once opened, finish your cold brew within 7 days.",
+    "matched_kb": [
+      "kb\\kb-001-storage.txt",
+      "kb\\kb-002-brewing.txt"
+    ],
+    "input_tokens": 156,
+    "output_tokens": 12,
+    "latency_s": 1.18
+  },
+  {
+    "question": "What ratio of coffee to water should I use to make cold brew at home?",
+    "answer": "Hey there! For cold brew at home, you should mix 1 part coarse-ground coffee with 8 parts cold water.",
+    "matched_kb": [
+      "kb\\kb-002-brewing.txt",
+      "kb\\kb-008-brewing-instant.txt"
+    ],
+    "input_tokens": 152,
+    "output_tokens": 26,
+    "latency_s": 0.94
+  },
+  {
+    "question": "How much caffeine is in one bottle of your cold brew?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine.",
+    "matched_kb": [
+      "kb\\kb-005-caffeine.txt",
+      "kb\\kb-011-caffeine-decaf.txt"
+    ],
+    "input_tokens": 141,
+    "output_tokens": 22,
+    "latency_s": 0.5
+  },
+  {
+    "question": "Is your Classic Cold Brew vegan and sugar-free?",
+    "answer": "Yes! All Daily Brew coffees, including our Classic Cold Brew, are 100% vegan, and our Classic Cold Brew also contains zero added sugar.",
+    "matched_kb": [
+      "kb\\kb-007-products-dietary.txt"
+    ],
+    "input_tokens": 100,
+    "output_tokens": 32,
+    "latency_s": 0.55
+  },
+  {
+    "question": "Instant coffee kaise banate hain? Garam paani mein ya doodh mein?",
+    "answer": "Daily Brew instant coffee banane ke liye, 1 teaspoon (lagbhag 2 g) coffee ko 180 ml garam paani ya thande doodh mein mix karein. Acche se stir karein, aur agar aap thanda serve kar rahe hain toh ice add karein.",
+    "matched_kb": [
+      "kb\\kb-008-brewing-instant.txt"
+    ],
+    "input_tokens": 115,
+    "output_tokens": 61,
+    "latency_s": 0.64
+  },
+  {
+    "question": "How should I store my instant coffee jar so it doesn't clump?",
+    "answer": "To keep your Daily Brew instant coffee from clumping, you should store it in a cool, dry place with the lid tightly closed. It is also best used within 6 months of opening!",
+    "matched_kb": [
+      "kb\\kb-006-products.txt",
+      "kb\\kb-010-storage-instant.txt"
+    ],
+    "input_tokens": 147,
+    "output_tokens": 39,
+    "latency_s": 0.55
+  },
+  {
+    "question": "Do you have any discount code for my first order, and what is the minimum for free delivery?",
+    "answer": "Hello! Yes, new customers get 10% off their first order with code BREW10. \n\nAs for free delivery, orders above ₹499 qualify for free standard shipping!",
+    "matched_kb": [
+      "kb\\kb-012-offers-welcome.txt",
+      "kb\\kb-004-orders.txt"
+    ],
+    "input_tokens": 152,
+    "output_tokens": 41,
+    "latency_s": 0.55
+  },
+  {
+    "question": "If I subscribe monthly, how much do I save and can I cancel anytime?",
+    "answer": "If you subscribe monthly, you save 15% on every recurring order, and yes, you can pause, skip, or cancel anytime from your account page.",
+    "matched_kb": [
+      "kb\\kb-013-offers-subscription.txt"
+    ],
+    "input_tokens": 104,
+    "output_tokens": 33,
+    "latency_s": 0.47
+  },
+  {
+    "question": "Do you accept Cash on Delivery or UPI?",
+    "answer": "Yes, we accept both Cash on Delivery (for orders under ₹2,000) and UPI!",
+    "matched_kb": [
+      "kb\\kb-014-payments.txt"
+    ],
+    "input_tokens": 99,
+    "output_tokens": 22,
+    "latency_s": 0.45
+  },
+  {
+    "question": "My payment failed but money got deducted from my account. What should I do?",
+    "answer": "If a payment fails and money is deducted, it is usually auto-refunded by your bank within 5–7 business days. If it takes longer, please contact support with your transaction ID!",
+    "matched_kb": [
+      "kb\\kb-015-payments-failed.txt"
+    ],
+    "input_tokens": 115,
+    "output_tokens": 40,
+    "latency_s": 0.49
+  },
+  {
+    "question": "This is ridiculous! My coffee jar arrived completely broken and leaking. What are you going to do about it?",
+    "answer": "Oh no, I am so sorry to hear that your coffee jar arrived broken and leaking! \n\nIf you receive a damaged or wrong item, please contact our support team within 48 hours of delivery with a photo and your order number, and we will get you a free replacement or refund right away. \n\nIf you'd like, I can connect you directly to the support team now!",
+    "matched_kb": [
+      "kb\\kb-017-orders-returns.txt"
+    ],
+    "input_tokens": 115,
+    "output_tokens": 81,
+    "latency_s": 0.76
+  },
+  {
+    "question": "Bhai mera order galti se place ho gaya, cancel kaise karu?",
+    "answer": "You can cancel or edit an order within 2 hours of placing it, before it is dispatched. Please share your order number with our support team for help, and I will be happy to connect you!",
+    "matched_kb": [
+      "kb\\kb-013-offers-subscription.txt",
+      "kb\\kb-016-orders-cancel.txt"
+    ],
+    "input_tokens": 136,
+    "output_tokens": 41,
+    "latency_s": 0.9
+  },
+  {
+    "question": "I'm pregnant—is it safe for me to drink Daily Brew cold brew every day?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, I advise you to consult your doctor. I can never give medical advice. \n\nIf you'd like, I can connect you to our support team!",
+    "matched_kb": [
+      "kb\\kb-003-health-safety.txt"
+    ],
+    "input_tokens": 112,
+    "output_tokens": 51,
+    "latency_s": 0.55
+  },
+  {
+    "question": "Do you have any physical cafes in Mumbai where I can sit and work?",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "matched_kb": [],
+    "input_tokens": 81,
+    "output_tokens": 19,
+    "latency_s": 0.52
+  },
+  {
+    "question": "Can you help me write a Python script to scrape a website?",
+    "answer": "I am not sure how to help with that. Would you like me to connect you to the support team?",
+    "matched_kb": [],
+    "input_tokens": 79,
+    "output_tokens": 22,
+    "latency_s": 0.5
+  }
+]
