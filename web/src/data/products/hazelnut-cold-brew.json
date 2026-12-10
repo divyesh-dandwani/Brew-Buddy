@@ -1,0 +1,63 @@
+{
+  "id": "hazelnut-cold-brew",
+  "name": "Hazelnut Cold Brew",
+  "packSize": "200ml × 6",
+  "tagline": "Rich roasted hazelnut aroma blended with our 16-hour cold brew.",
+  "sellingPrice": 570,
+  "mrp": 630,
+  "rating": 4.7,
+  "reviewCount": 86,
+  "badge": "Customer Favorite",
+  "accentColor": "bg-stone-800",
+  "benefits": [
+    {
+      "title": "Natural Hazelnut Notes",
+      "description": "Balanced nutty sweetness without heavy syrups or artificial aftertaste."
+    },
+    {
+      "title": "16-Hour Cold Extraction",
+      "description": "Low-acid Arabica brew that stays gentle on your stomach."
+    },
+    {
+      "title": "100% Vegan & Dairy-Free",
+      "description": "Ready to drink straight from the fridge or over ice."
+    }
+  ],
+  "ingredients": "100% Arabica Coffee, Filtered Water, Natural Hazelnut Flavour. (Dairy-free, vegan.)",
+  "servingInstructions": "Keep refrigerated at 2–6°C. Shake gently before opening and enjoy chilled. Finish within 7 days of opening.",
+  "faqs": [
+    {
+      "question": "Does it contain real dairy or nuts?",
+      "answer": "It is 100% vegan and dairy-free, made with natural hazelnut flavouring."
+    },
+    {
+      "question": "How much caffeine is in one bottle?",
+      "answer": "Each 200ml bottle has about 150 mg of caffeine."
+    },
+    {
+      "question": "How should I store it?",
+      "answer": "Keep refrigerated at 2–6°C and finish within 7 days after opening."
+    },
+    {
+      "question": "Can I cancel or edit my order?",
+      "answer": "Yes, you can cancel or edit an order within 2 hours of placing it, before dispatch."
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Priya N.",
+      "rating": 5,
+      "comment": "The hazelnut aroma is amazing and not overly sweet."
+    },
+    {
+      "name": "Kabir M.",
+      "rating": 5,
+      "comment": "My go-to afternoon coffee. Tastes like a cafe drink."
+    },
+    {
+      "name": "Sneha T.",
+      "rating": 4,
+      "comment": "Great flavor! Wish there was a 12-pack option too."
+    }
+  ]
+}

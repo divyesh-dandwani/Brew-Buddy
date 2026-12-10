@@ -1,0 +1,63 @@
+{
+  "id": "classic-cold-brew",
+  "name": "Classic Cold Brew",
+  "packSize": "200ml × 6",
+  "tagline": "Smooth, bold, slow-steeped for 16 hours with zero added sugar.",
+  "sellingPrice": 540,
+  "mrp": 600,
+  "rating": 4.8,
+  "reviewCount": 124,
+  "badge": "Bestseller",
+  "accentColor": "bg-amber-900",
+  "benefits": [
+    {
+      "title": "16-Hour Slow Steep",
+      "description": "Cold-extracted for low acidity and a naturally smooth, chocolatey finish."
+    },
+    {
+      "title": "Clean Energy (~150 mg)",
+      "description": "Each 200ml bottle delivers steady caffeine without jitters or crash."
+    },
+    {
+      "title": "100% Vegan & Zero Sugar",
+      "description": "Dairy-free, no preservatives, and zero added sugar—just pure coffee."
+    }
+  ],
+  "ingredients": "100% Arabica Coffee, Filtered Water. (Zero added sugar, dairy-free, vegan.)",
+  "servingInstructions": "Keep refrigerated at 2–6°C. Shake well and serve chilled over ice, or pour over cold milk. Once opened, finish within 7 days.",
+  "faqs": [
+    {
+      "question": "How much caffeine is in one bottle?",
+      "answer": "Each 200ml bottle of Classic Cold Brew contains about 150 mg of caffeine."
+    },
+    {
+      "question": "How should I store it?",
+      "answer": "Keep refrigerated at 2–6°C. Once opened, finish within 7 days for the best taste."
+    },
+    {
+      "question": "Is it vegan and sugar-free?",
+      "answer": "Yes! All Daily Brew coffees are 100% vegan and dairy-free, and Classic Cold Brew has zero added sugar."
+    },
+    {
+      "question": "How long does delivery take?",
+      "answer": "Orders ship in 1–2 business days and delivery takes 3–7 business days depending on your pin code."
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Aarav S.",
+      "rating": 5,
+      "comment": "Super smooth and zero bitterness. Saves me so much time every morning!"
+    },
+    {
+      "name": "Meera K.",
+      "rating": 5,
+      "comment": "Love that it has no added sugar. Tastes great over ice with oat milk."
+    },
+    {
+      "name": "Rohan D.",
+      "rating": 4,
+      "comment": "Strong caffeine kick and very convenient 200ml bottles."
+    }
+  ]
+}
