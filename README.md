@@ -75,17 +75,24 @@ npm run build    # production build (dist/)
 | Metric | Baseline (`results_baseline.json`) | Optimized (`results_optimized.json`) | Change |
 | :--- | :---: | :---: | :---: |
 | **Total Input Tokens** | `13,552` | `1,804` | **-86.7%** |
+| **Average Input Tokens / Question** | `903.5` | `120.3` | **-86.7%** |
 | **Total Output Tokens** | `550` | `542` | -1.5% |
+| **Average Output Tokens / Question** | `36.7` | `36.1` | -1.6% |
 | **Total Tokens** | `14,102` | `2,346` | **-83.4%** |
 | **Average Latency** | `0.68s` | `0.64s` | **-5.9%** |
+| **Estimated Cost per 1,000 Questions (₹)** | `₹30.84` | `₹10.74` | **-65.2%** |
 | **Answer Quality** | 15 / 15 | 15 / 15 | Same quality |
 
 ### Cost Calculation Formula
+Using verified **Gemini 3.5 Flash-Lite** pricing (`ai.google.dev`, checked Dec 10, 2026): **$0.30 / 1M input tokens** and **$2.50 / 1M output tokens** (converted at `1 USD = ₹85`):
 ```text
-Total Cost = (Input Tokens / 1,000,000) * Input_Price_Per_1M
-           + (Output Tokens / 1,000,000) * Output_Price_Per_1M
+Cost per 1,000 Questions (₹) = (
+    (Avg_Input_Tokens * 1,000 / 1,000,000) * $0.30
+  + (Avg_Output_Tokens * 1,000 / 1,000,000) * $2.50
+) * 85
 ```
-Because input tokens dropped by **86.7%**, input API cost drops by **86.7%** per 15 questions (and even more as the KB grows).
+- **Baseline:** `((903.5 * 1,000 / 1M) * $0.30 + (36.7 * 1,000 / 1M) * $2.50) * 85 = ₹30.84`
+- **Optimized:** `((120.3 * 1,000 / 1M) * $0.30 + (36.1 * 1,000 / 1M) * $2.50) * 85 = ₹10.74`
 
 ---
 
