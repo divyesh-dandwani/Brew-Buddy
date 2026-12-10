@@ -16,6 +16,6 @@
 
 ---
 
-## Independent Technical Decision
-- **Decision:** I chose to stick with **Python** and build `optimized.py` on top of the existing setup instead of switching languages or adding a heavy vector database.
-- **Reason:** The assignment already provided `baseline.py` in Python, and with 17 small text files, simple keyword-based retrieval in Python is fast, free, easy to debug, and already cut input tokens by **86.7%**.
+## Independent Technical Decisions
+- **Sticking with Python & keyword retrieval (Part B):** I chose to stick with **Python** and build `optimized.py` on top of the existing setup instead of switching languages or adding a heavy vector database. The assignment already provided `baseline.py` in Python, and with 17 small text files, simple keyword-based retrieval is fast, free, easy to debug, and already cut input tokens by **86.7%**.
+- **Performing the Part A Git commit myself:** I chose to perform the Part A Git commit myself instead of asking the AI agent to commit it. I wanted to understand and control the Git workflow and ensure that only the `web/` folder was included, keeping Part B untouched.

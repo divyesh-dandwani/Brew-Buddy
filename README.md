@@ -1,8 +1,54 @@
-# Brew Buddy — Daily Brew AI Support Assistant
+# Brew Buddy — Daily Brew (Part A & Part B)
 
-Brew Buddy is a customer support assistant for **Daily Brew** coffee. It answers customer questions using a 17-file knowledge base (`kb/`) while keeping API token usage and costs as low as possible.
+Brew Buddy is a two-part project for **Daily Brew** coffee:
+- **Part A (`web/`):** A mobile-first, JSON-driven coffee product detail page.
+- **Part B (Root):** An AI customer support assistant that answers customer questions from a 17-file knowledge base (`kb/`) while cutting API token usage and costs.
 
-## Setup (Under 5 Minutes)
+---
+
+## Project Structure
+```text
+Brew-Buddy/
+├── baseline.py, optimized.py   # Part B: AI support assistant (naive vs. optimized)
+├── kb/                         # Part B: 17 plain-text knowledge base files
+├── eval/                       # Part B: 15 test questions & expected criteria
+├── results_*.json              # Part B: saved token & latency results
+├── web/                        # Part A: React + Vite + Tailwind CSS product page
+│   ├── src/data/               # Product JSONs & date-based offer.json
+│   └── src/components/         # Reusable mobile-first UI components
+├── AGENTS.md, AI_NOTES.md      # Project guidelines & learning notes
+└── ai-logs/                    # Genuine Antigravity session transcripts
+```
+
+---
+
+## Part A: Mobile-First Product Detail Page (`web/`)
+
+### What It Does
+A responsive product detail page for **Daily Brew** where all product copy, pricing, FAQs, reviews, and promotional offers are loaded from JSON files—no product data is hardcoded in components.
+
+### Features Implemented
+- **Classic Cold Brew (`200ml × 6`):** Selling price `₹540`, MRP `₹600` (`10% OFF`), 3 benefits, ingredients, serving instructions, 4 collapsible FAQs, and customer reviews.
+- **Reusable Second Product:** Includes **Hazelnut Cold Brew** (`hazelnut-cold-brew.json`) with a header switcher to demonstrate the same components rendering a different JSON file.
+- **Date-Based Offer Banner:** `OfferBanner.jsx` reads `startDate` and `endDate` from `web/src/data/offer.json` and automatically shows or hides based on the current date.
+- **Mobile-First Layout:** Designed for `375px` mobile screens first, scaling cleanly to tablet (`md:`) and desktop widths.
+
+### Tech Stack
+- React 19, Vite, Tailwind CSS v4 (`@tailwindcss/vite`), JavaScript, JSON.
+
+### Setup, Run & Build (Part A)
+```powershell
+cd web
+npm install
+npm run dev      # start local dev server
+npm run build    # production build (dist/)
+```
+
+---
+
+## Part B: AI Customer Support Assistant (Root)
+
+### Setup (Under 5 Minutes)
 1. Install dependencies:
    ```powershell
    pip install -r requirements.txt
@@ -20,11 +66,11 @@ Brew Buddy is a customer support assistant for **Daily Brew** coffee. It answers
    python optimized.py
    ```
 
-## How It Works
+### How It Works
 - **`baseline.py`:** Loads all 17 KB files and sends the entire knowledge base in the system prompt on every single question.
 - **`optimized.py`:** Uses lightweight keyword-based retrieval (`retrieve_kb`) with stop-word filtering, a small Hinglish/synonym map, and a `2x` topic boost to send only the **top 1–2 relevant KB entries** (or none for off-topic questions).
 
-## Actual Results (15 Evaluation Questions)
+### Actual Results (15 Evaluation Questions)
 
 | Metric | Baseline (`results_baseline.json`) | Optimized (`results_optimized.json`) | Change |
 | :--- | :---: | :---: | :---: |
@@ -41,11 +87,17 @@ Total Cost = (Input Tokens / 1,000,000) * Input_Price_Per_1M
 ```
 Because input tokens dropped by **86.7%**, input API cost drops by **86.7%** per 15 questions (and even more as the KB grows).
 
+---
+
 ## Limitations & Future Improvements
-- **Limitations:** Keyword matching relies on exact words or manual entries in `SYNONYM_MAP`, so new slang or typos can still miss.
-- **With one more week:** I would add a simple **response cache** for repeated FAQs (0 tokens) and **fuzzy matching or lightweight embeddings** to handle typos and paraphrases automatically.
+- **Limitations:**
+  - *Part B:* Keyword matching relies on exact words or manual entries in `SYNONYM_MAP`, so new slang or typos can still miss.
+  - *Part A:* Cart state is local UI feedback only (no backend checkout).
+- **With one more week:**
+  - *Part B:* Add a simple **response cache** for repeated FAQs (0 tokens) and **fuzzy matching or lightweight embeddings** to handle typos and paraphrases automatically.
+  - *Part A:* Add real product images, a slide-out cart drawer, and connect the product page to a live Brew Buddy chat widget.
 
 ## Expanding for Dubai
 To launch Brew Buddy in Dubai, we would:
 - Add **Arabic** (and Arabizi) support to `SYNONYM_MAP` and `kb/` entries.
-- Update currency from `₹` to **AED** (e.g., free delivery threshold and COD limits) and adjust shipping/delivery timelines for UAE emirates.
+- Update currency from `₹` to **AED** in both Part A JSONs and Part B KB entries, and adjust shipping/delivery timelines for UAE emirates.
