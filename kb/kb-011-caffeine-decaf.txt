@@ -1,0 +1,3 @@
+id: kb-011
+topic: caffeine
+text: Daily Brew offers a Decaf Whole Bean option with less than 5 mg of caffeine per cup, compared to about 60 mg in our regular instant coffee.

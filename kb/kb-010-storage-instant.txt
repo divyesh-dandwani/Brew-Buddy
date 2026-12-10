@@ -1,0 +1,3 @@
+id: kb-010
+topic: storage
+text: Keep Daily Brew instant coffee in a cool, dry place with the lid tightly closed to prevent clumping. Best used within 6 months of opening.

@@ -1,0 +1,3 @@
+id: kb-016
+topic: orders
+text: You can cancel or edit an order within 2 hours of placing it, before it is dispatched. Share your order number with our support team for help.

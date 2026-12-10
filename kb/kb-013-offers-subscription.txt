@@ -1,0 +1,3 @@
+id: kb-013
+topic: offers
+text: Daily Brew monthly subscribers save 15% on every recurring order and can pause, skip, or cancel anytime from their account page.
