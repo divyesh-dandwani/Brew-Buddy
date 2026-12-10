@@ -3,6 +3,12 @@
 import glob
 import time
 import json
+from dotenv import load_dotenv
+from google import genai
+from google.genai import types
+
+load_dotenv()
+client = genai.Client()
 
 
 def load_kb():
@@ -28,11 +34,16 @@ KNOWLEDGE BASE:
 
 
 def call_llm(system, user):
-    """Plug in your provider here (Claude, OpenAI, Gemini, Groq...).
-    Must return: (answer_text, input_tokens, output_tokens).
-    Most provider responses include token usage; use those numbers.
-    """
-    raise NotImplementedError
+    """Call Gemini via the Google GenAI SDK and return (text, input_tokens, output_tokens)."""
+    response = client.models.generate_content(
+        model="gemini-3.5-flash-lite",
+        contents=user,
+        config=types.GenerateContentConfig(
+            system_instruction=system,
+        ),
+    )
+    usage = response.usage_metadata
+    return response.text, usage.prompt_token_count, usage.candidates_token_count
 
 
 def answer(question):
