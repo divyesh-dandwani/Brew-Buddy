@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How long can I keep an opened bottle of cold brew in the fridge?",
+    "answer": "Once opened, finish your Daily Brew cold brew within 7 days.",
+    "input_tokens": 903,
+    "output_tokens": 14,
+    "latency_s": 1.06
+  },
+  {
+    "question": "What ratio of coffee to water should I use to make cold brew at home?",
+    "answer": "To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain.",
+    "input_tokens": 904,
+    "output_tokens": 38,
+    "latency_s": 0.84
+  },
+  {
+    "question": "How much caffeine is in one bottle of your cold brew?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine.",
+    "input_tokens": 900,
+    "output_tokens": 22,
+    "latency_s": 1.03
+  },
+  {
+    "question": "Is your Classic Cold Brew vegan and sugar-free?",
+    "answer": "Yes! All Daily Brew coffees are 100% vegan and dairy-free, and our Classic Cold Brew contains zero added sugar.",
+    "input_tokens": 899,
+    "output_tokens": 28,
+    "latency_s": 0.78
+  },
+  {
+    "question": "Instant coffee kaise banate hain? Garam paani mein ya doodh mein?",
+    "answer": "Daily Brew instant coffee banane ke liye, 1 teaspoon (lagbhag 2 g) instant coffee ko 180 ml garam paani ya thande doodh mein milayein. Achi tarah stir karein, aur agar aap thanda serve kar rahe hain toh ice add karein!",
+    "input_tokens": 905,
+    "output_tokens": 63,
+    "latency_s": 0.63
+  },
+  {
+    "question": "How should I store my instant coffee jar so it doesn't clump?",
+    "answer": "Keep Daily Brew instant coffee in a cool, dry place with the lid tightly closed to prevent clumping. It is best used within 6 months of opening.",
+    "input_tokens": 903,
+    "output_tokens": 32,
+    "latency_s": 0.53
+  },
+  {
+    "question": "Do you have any discount code for my first order, and what is the minimum for free delivery?",
+    "answer": "Yes! New customers get 10% off their first order with the code **BREW10**. \n\nAdditionally, orders above ₹499 qualify for free standard shipping!",
+    "input_tokens": 908,
+    "output_tokens": 38,
+    "latency_s": 0.61
+  },
+  {
+    "question": "If I subscribe monthly, how much do I save and can I cancel anytime?",
+    "answer": "Hello! \n\nIf you subscribe monthly, you save 15% on every recurring order, and you can pause, skip, or cancel anytime right from your account page. \n\nLet me know if you have any other questions!",
+    "input_tokens": 904,
+    "output_tokens": 48,
+    "latency_s": 0.57
+  },
+  {
+    "question": "Do you accept Cash on Delivery or UPI?",
+    "answer": "Yes! We accept UPI as well as Cash on Delivery (COD) for orders under ₹2,000.",
+    "input_tokens": 897,
+    "output_tokens": 24,
+    "latency_s": 0.59
+  },
+  {
+    "question": "My payment failed but money got deducted from my account. What should I do?",
+    "answer": "If a payment fails and money is deducted, it is usually auto-refunded by your bank within 5–7 business days. If it takes longer, please contact support with your transaction ID!",
+    "input_tokens": 904,
+    "output_tokens": 40,
+    "latency_s": 0.67
+  },
+  {
+    "question": "This is ridiculous! My coffee jar arrived completely broken and leaking. What are you going to do about it?",
+    "answer": "I'm so sorry to hear that your coffee jar arrived broken and leaking! \n\nIf you receive a damaged or wrong item, please contact our support team within 48 hours of delivery with a photo and your order number, and they will arrange a free replacement or refund for you. \n\nWould you like me to connect you to the support team right now?",
+    "input_tokens": 910,
+    "output_tokens": 75,
+    "latency_s": 0.64
+  },
+  {
+    "question": "Bhai mera order galti se place ho gaya, cancel kaise karu?",
+    "answer": "Hey! You can cancel or edit an order within 2 hours of placing it, before it is dispatched. Please share your order number with our support team, and I can connect you to them for help!",
+    "input_tokens": 904,
+    "output_tokens": 42,
+    "latency_s": 0.66
+  },
+  {
+    "question": "I'm pregnant—is it safe for me to drink Daily Brew cold brew every day?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor. \n\nIf you'd like, I can connect you to the support team for any other assistance!",
+    "input_tokens": 907,
+    "output_tokens": 45,
+    "latency_s": 0.58
+  },
+  {
+    "question": "Do you have any physical cafes in Mumbai where I can sit and work?",
+    "answer": "I am not sure about that! Would you like me to connect you to the support team?",
+    "input_tokens": 903,
+    "output_tokens": 19,
+    "latency_s": 0.62
+  },
+  {
+    "question": "Can you help me write a Python script to scrape a website?",
+    "answer": "I am not sure how to help with that. Would you like me to connect you to the support team?",
+    "input_tokens": 901,
+    "output_tokens": 22,
+    "latency_s": 0.45
+  }
+]
